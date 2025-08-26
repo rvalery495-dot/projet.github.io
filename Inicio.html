@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PROJET</title>
+<link rel="icon" type="image/png" href="icono.png">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <link rel="stylesheet" href="inicio.css">
+
+  <style>
+    /* 👇 solo agrego estilos para que la animación funcione */
+    #hero h2 span {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+  </style>
+</head>
+<body>
+  
+
+  <!-- NAVBAR -->
+<header>
+  <img src="image-removebg-preview.png" alt="Logo de PROJET" style="height:50px;">
+  <nav>
+    <a href="#hero">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#portafolio">Portafolio</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <h2 id="titulo">Bienvenido a PROJET</h2>
+    <p>Soluciones integrales en mantenimiento de equipos de codificación.</p>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="section" id="servicios">
+  <h3>Nuestros Servicios</h3>
+  
+  <div class="services-grid">
+    <div class="service-card">
+      <h4>🛠️ Mantenimiento Preventivo y Correctivo</h4>
+      <p>Especialistas en la marca Videojet. Ofrecemos backup con un equipo nuestro sin costo extra si es necesario.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>⚡ Asistencia Técnica y Operativa</h4>
+      <p>Te ayudamos a que tu producción continúe sin interrupciones.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>📦 Proyectos de Codificado</h4>
+      <p>Desarrollamos proyectos de codificado adaptados a tus necesidades.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>🔧 Venta de Refacciones Originales</h4>
+      <p>Garantizamos piezas originales para mantener tus equipos en óptimas condiciones.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>🖋️ Venta de Insumos de Calidad</h4>
+      <p>Insumos de gran rendimiento y durabilidad para tu producción.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>💻 Venta de Equipos Seminuevos</h4>
+      <p>Equipos seminuevos con garantía para una inversión segura.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>📅 Planes de Mantenimiento</h4>
+      <p>Programamos mantenimientos preventivos para evitar paros inesperados.</p>
+    </div>
+
+    <div class="service-card">
+      <h4>🏭 Lotificado o Maquila de Producto</h4>
+      <p>Servicio de lotificado o maquila adaptado a tus necesidades de producción.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PORTAFOLIO -->
+<section class="section" id="portafolio">
+  <h3>Nuestros Últimos Trabajos</h3>
+  <p>Estos son algunos de nuestros proyectos más recientes.</p>
+  <div class="grid">
+    <img src="trabajo 1.jpeg" alt="Proyecto 1">
+    <img src="trabajo 2.jpeg" alt="Proyecto 2">
+    <img src="trabajo 3.jpeg" alt="Proyecto 3">
+    <img src="trabajo 4.jpeg" alt="Proyecto 4">
+    <img src="trabajo 5.jpeg" alt="Proyecto 5">
+    <img src="trabajo 6.jpeg" alt="Proyecto 6">
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Mapa de ubicación -->
+    <div class="footer-map">
+      <iframe
+        src="https://www.google.com/maps?q=C.+19+64,+Estado+de+Mexico,+57210+Cdad.+Nezahualcóyotl,+Méx.&hl=es&z=15&output=embed"
+        allowfullscreen="" loading="lazy"></iframe>
+    </div>
+
+    <!-- Información de contacto -->
+    <div class="footer-info">
+      <h3>📍 Contáctanos</h3>
+      <p>
+        C. 19 64 <br>
+        Estado de Mexico, 57210 <br>
+        Cdad. Nezahualcóyotl, Méx.
+      </p>
+      <ul class="contact-list">
+        <li><i class="fa fa-phone"></i> <a href="tel:5569785815">5569785815</a></li>
+        <li><i class="fa fa-phone"></i> <a href="tel:5540895107">5540895107</a></li> 
+        <li><i class="fa fa-envelope"></i> 
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=atencionprojet@gmail.com" target="_blank">
+            atencionprojet@gmail.com
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- COPYRIGHT fuera del contenedor principal -->
+  <div class="footer-bottom">
+    <p class="copyright">
+      &copy; 2025 PROJET - Todos los Derechos Reservados.
+    </p>
+    <div id="go-top">
+      <a href="#hero" class="go-top-btn"><i class="fa fa-arrow-up"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- Font Awesome para íconos -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<!-- 👇 Script de animación -->
+<script>
+  const titulo = document.getElementById("titulo");
+  const letras = titulo.textContent.split("");
+  titulo.innerHTML = letras.map(l => `<span>${l === " " ? "&nbsp;" : l}</span>`).join("");
+
+  gsap.to("#titulo span", {
+    opacity: 1,
+    y: 0,
+    duration: 0.6,
+    ease: "power3.out",
+    stagger: 0.05
+  });
+</script>
+
+</body>
+</html>
